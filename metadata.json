@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Coffee \u0026 Co.",
+  "description": "Luxury café and artisanal roastery website featuring specialty coffee, gourmet breakfast, handcrafted desserts, visual gallery, and instant table reservations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
